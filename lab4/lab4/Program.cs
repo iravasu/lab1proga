@@ -1,4 +1,4 @@
-﻿
+
 namespace lab4
 {
     #region strategy
@@ -81,7 +81,7 @@ namespace lab4
         }
     }
 
-    public class admin : Isupport
+    public class oper : Isupport
     {
         private Isupport _nextsupp;
 
@@ -100,7 +100,7 @@ namespace lab4
         }
     }
 
-    public class proger : Isupport
+    public class admin : Isupport
     {
         private Isupport _nextsupp;
 
@@ -176,8 +176,8 @@ namespace lab4
 
             Console.WriteLine("проверка цепочки");
             Isupport b = new bot();
-            Isupport a = new admin();
-            Isupport p = new proger();
+            Isupport a = new oper();
+            Isupport p = new admin();
             b.setnext(a);
             a.setnext(p);
             ticket t1 = new ticket(problemtype.easy);
