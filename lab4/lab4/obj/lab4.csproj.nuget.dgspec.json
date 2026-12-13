@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\safar\\source\\repos\\lab4\\lab4\\lab4.csproj": {}
+    "C:\\Users\\safar\\source\\repos\\lab1proga\\lab4\\lab4\\lab4.csproj": {}
   },
   "projects": {
-    "C:\\Users\\safar\\source\\repos\\lab4\\lab4\\lab4.csproj": {
+    "C:\\Users\\safar\\source\\repos\\lab1proga\\lab4\\lab4\\lab4.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\safar\\source\\repos\\lab4\\lab4\\lab4.csproj",
+        "projectUniqueName": "C:\\Users\\safar\\source\\repos\\lab1proga\\lab4\\lab4\\lab4.csproj",
         "projectName": "lab4",
-        "projectPath": "C:\\Users\\safar\\source\\repos\\lab4\\lab4\\lab4.csproj",
+        "projectPath": "C:\\Users\\safar\\source\\repos\\lab1proga\\lab4\\lab4\\lab4.csproj",
         "packagesPath": "C:\\Users\\safar\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\safar\\source\\repos\\lab4\\lab4\\obj\\",
+        "outputPath": "C:\\Users\\safar\\source\\repos\\lab1proga\\lab4\\lab4\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\safar\\AppData\\Roaming\\NuGet\\NuGet.Config",
