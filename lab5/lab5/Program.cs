@@ -1,6 +1,4 @@
-﻿using static System.Runtime.InteropServices.JavaScript.JSType;
-
-namespace lab5
+﻿namespace lab5
 {
     #region proxy
 
